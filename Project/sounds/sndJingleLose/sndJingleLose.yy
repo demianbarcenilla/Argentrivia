@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sndJingleLose",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":-1.0,
+  "name":"sndJingleLose",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sndJingleLose.wav",
+  "type":0,
+  "volume":1.0,
+}
